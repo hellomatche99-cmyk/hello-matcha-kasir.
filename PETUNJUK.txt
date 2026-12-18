@@ -1,0 +1,60 @@
+HELLO.MATCHA — KASIR PWA iPhone
+
+CARA MEMASANG / MEMPERBARUI
+1. Ekstrak ZIP ini.
+2. Unggah seluruh isi folder ke root repository GitHub Pages (termasuk index.html, logo.webp, sw.js, manifest, ikon, dan foto produk).
+3. Commit perubahan ke branch yang dipakai GitHub Pages.
+4. Tunggu GitHub Pages selesai menerbitkan perubahan.
+5. Buka kembali situs di Safari. Cache aplikasi diperbarui dengan versi service worker baru. Jika masih terlihat versi lama, tutup tab Safari lalu buka lagi.
+6. Untuk memasang sebagai aplikasi iPhone: Safari > Bagikan > Tambahkan ke Layar Utama.
+
+PEMBARUAN DESAIN
+- Logo panda MATCHA tampil lebih besar dengan animasi mengambang yang lembut.
+- Latar cream-matcha, kartu dengan gradasi halus, dan transisi antarlaman.
+- Tulisan keterangan kasir/offline/penyimpanan di header dihilangkan.
+- Animasi latar dan micro-interaction tombol/kartu dibuat ringan.
+
+FITUR APLIKASI
+- Dashboard omzet, gelas terjual, transaksi, pengeluaran, dan estimasi laba.
+- Kasir dengan keranjang, kuantitas, dan pembayaran Tunai/QRIS/Transfer.
+- Kelola produk: tambah, edit, dan hapus produk.
+- Kelola pengeluaran dan hapus catatan pengeluaran.
+- Laporan transaksi, filter tanggal, dan ekspor CSV.
+- Hapus satu transaksi dengan konfirmasi.
+- Hapus semua laporan: menghapus seluruh riwayat transaksi DAN pengeluaran; daftar produk tetap tersimpan.
+- Cadangkan data JSON dan pulihkan dari file JSON.
+
+PENTING TENTANG PENGHAPUSAN & DATA
+Sebelum memilih “Hapus semua laporan”, buat cadangan melalui Laporan > Cadangkan JSON jika data mungkin diperlukan lagi. Penghapusan semua laporan bersifat permanen pada perangkat ini sampai dipulihkan dari cadangan. Data disimpan lokal di browser/perangkat (localStorage), tidak otomatis tersinkron ke perangkat lain.
+
+Aplikasi ini adalah PWA, bukan file IPA/App Store.
+
+
+CATATAN PEMBARUAN DESAIN v5
+Dashboard sekarang menggunakan layout hijau-matcha dengan logo panda, kartu statistik berikon, pemilih tanggal, dan panel aktivitas/laba. Service worker v5 memakai strategi network-first untuk halaman HTML agar update GitHub Pages lebih cepat terbaca. Unggah ulang seluruh isi ZIP ke root repository, jangan hanya index.html.
+
+
+VERSI 4 - ANIMASI TERLIHAT
+- Cache Service Worker diperbarui ke v6.
+- Lapisan gelembung dipindah ke atas latar agar terlihat.
+- Maskot, ornamen, ikon statistik, dan kilau judul diberi animasi lebih jelas.
+- Tetap menghormati pengaturan Reduce Motion perangkat.
+
+
+VERSI 7 - ANIMASI KERANJANG PREMIUM
+- Saat produk dipilih, kartu memberi kilau dan label centang "Masuk keranjang".
+- Foto produk terbang menuju judul keranjang dengan efek mengecil.
+- Notifikasi sukses muncul dengan centang pop dan panda melompat.
+- Jumlah item keranjang membesar sesaat dan panel keranjang berdenyut.
+- Animasi menghormati pengaturan Reduce Motion perangkat.
+- Cache Service Worker diperbarui ke v7 agar file baru dimuat.
+
+
+VERSI 8 - LOGO BARU & MENU PREMIUM
+- Logo resmi Matché panda + minuman matcha menggantikan logo lama; latar putih dihilangkan agar menyatu dengan header.
+- Logo diberi animasi floating dan glow lembut, plus indikator status siap digunakan.
+- Halaman kasir didesain ulang dengan judul menu, kolom pencarian modern, label menu, kartu produk premium, dan tombol tambah berbentuk bulat.
+- Foto produk, harga, dan fungsi keranjang tetap terhubung ke data kasir yang sudah ada.
+- Ikon aplikasi dan nama PWA diperbarui mengikuti logo Matché.
+- Cache Service Worker dinaikkan ke v8 agar update tidak tertahan cache lama.
+- Seluruh fitur kasir, produk, biaya, laporan, dan animasi keranjang versi 7 dipertahankan.
